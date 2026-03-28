@@ -1,0 +1,26 @@
+# Xcode user-specific files
+xcuserdata/
+*.xcuserstate
+*.pbxuser
+*.perspectivev3
+
+# Xcode workspace (auto-generated, not needed in repo)
+*.xcworkspace/
+
+# Boilerplate test targets
+cueTests/
+cueUITests/
+
+# Build output
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
